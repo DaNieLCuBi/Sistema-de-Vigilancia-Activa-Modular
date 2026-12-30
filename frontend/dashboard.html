@@ -1,0 +1,13 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Centro de control · Vigía</title><link rel="stylesheet" href="/css/tailwind.css"><link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/risk.css"></head>
+<body hidden class="min-h-screen antialiased tabular-nums"><header><div class="brand"><i></i>VIGÍA</div><nav></nav><a style="color:#5be2bd" href="/app-ciudadana.html" target="_blank" rel="noopener">Portal ciudadano</a><button id="engine" hidden></button><span id="user"></span><button id="logout">Salir</button></header>
+<main><div class="row"><small>SEM-LIMA-001  /  LIMA, PERÚ</small><time></time></div><div id="view"></div></main><div id="toast" hidden role="status"></div><template id="integration-card">
+<article><h2>Integraciones y Credenciales (Telegram / Gemini AI)</h2>
+<p>Los campos vacíos conservan el valor guardado. Guarda antes de probar el envío.</p>
+<form autocomplete="off">
+<label>Token del bot de Telegram<input type="password" autocomplete="new-password" name="TELEGRAM_BOT_TOKEN"></label>
+<label>Identificador del chat<input type="password" autocomplete="new-password" name="TELEGRAM_CHAT_ID"></label>
+<label>Clave de Gemini AI<input type="password" autocomplete="new-password" name="GEMINI_API_KEY"></label>
+<div class="actions"><button class="primary" type="submit">Guardar credenciales</button><button type="button" id="test-telegram">Probar envío Telegram</button></div>
+<p role="status"></p>
+</form></article></template><dialog></dialog><script type="module" src="/js/auth.js"></script></body></html>
+

@@ -1,0 +1,6 @@
+build/
+lib/*.jar
+
+propios/
+hist-*/
+ejecucion-*/

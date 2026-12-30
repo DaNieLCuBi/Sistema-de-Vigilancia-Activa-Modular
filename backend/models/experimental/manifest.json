@@ -1,0 +1,327 @@
+[
+  {
+    "archivo": "casco.pt",
+    "url": "https://huggingface.co/sharathhhhh/safetyHelmet-detection-yolov8/resolve/main/best.pt",
+    "licencia": "Apache-2.0",
+    "sha256_publicado": "06297f6c2d27bd157297866e526710e8ffc06b5c04da28ab77db949e805c141c",
+    "tamano_publicado_MB": 6.25,
+    "fecha_consulta": "2026-12-24",
+    "fecha_descarga": "2026-12-25T03:18:26.503805+00:00",
+    "sha256_local": "06297f6c2d27bd157297866e526710e8ffc06b5c04da28ab77db949e805c141c",
+    "bytes": 6246570,
+    "names": {
+      "0": "With helmet",
+      "1": "  Without helmet"
+    },
+    "estado": "EXPERIMENTAL / SOLO DEMO / NO_PROMOVER",
+    "mapping": {
+      "0": "casco",
+      "1": "sin_casco"
+    },
+    "arch": [
+      "Conv",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "SPPF",
+      "Upsample",
+      "Concat",
+      "C2f",
+      "Upsample",
+      "Concat",
+      "C2f",
+      "Conv",
+      "Concat",
+      "C2f",
+      "Conv",
+      "Concat",
+      "C2f",
+      "Detect"
+    ],
+    "params": 3011238,
+    "train_size": 640,
+    "ultralytics": "8.4.216",
+    "task": "detect",
+    "torch": "2.14.1+cu126",
+    "fps": 64.12,
+    "vram_mib": 14.0,
+    "fp16": true,
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "fixtures": {
+      "000000000064.jpg": [],
+      "000000000071.jpg": [],
+      "000000000073.jpg": [],
+      "000000000086.jpg": [
+        [
+          "With helmet",
+          0.731
+        ]
+      ],
+      "000000000094.jpg": [],
+      "000000000142.jpg": [],
+      "000000000149.jpg": [],
+      "000000000164.jpg": [],
+      "000000000241.jpg": [
+        [
+          "  Without helmet",
+          0.768
+        ]
+      ],
+      "000000000247.jpg": [],
+      "000000000260.jpg": [],
+      "000000000283.jpg": [],
+      "000000000307.jpg": [],
+      "000000000328.jpg": [
+        [
+          "  Without helmet",
+          0.765
+        ],
+        [
+          "  Without helmet",
+          0.652
+        ]
+      ],
+      "000000000359.jpg": [],
+      "000000000387.jpg": [],
+      "000000000395.jpg": [],
+      "000000000419.jpg": [],
+      "000000000486.jpg": [],
+      "000000000529.jpg": [
+        [
+          "With helmet",
+          0.83
+        ]
+      ],
+      "000000000540.jpg": [],
+      "000000000560.jpg": [],
+      "000000000629.jpg": [],
+      "000000000643.jpg": [],
+      "000000000650.jpg": [],
+      "plate.jpg": []
+    },
+    "diagnostico": {
+      "modelo": "casco",
+      "sha256": "06297f6c2d27bd157297866e526710e8ffc06b5c04da28ab77db949e805c141c",
+      "umbral": 0.65,
+      "dispositivo": "cuda:0",
+      "frames": 7,
+      "etiquetas": 7,
+      "fps": 3.74,
+      "vram_mib": 16.55,
+      "tn": 6,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "arquitectura_inferida": "YOLOv8n compatible por topologia C2f/SPPF/Detect y parametros",
+    "metodo_fps": "bus.jpg 640 CUDA quantize=16, 5 calentamientos y 60 iteraciones"
+  },
+  {
+    "archivo": "placas.pt",
+    "url": "https://huggingface.co/Koushim/yolov8-license-plate-detection/resolve/main/best.pt",
+    "licencia": "MIT",
+    "sha256_publicado": "2d95861825bb4184404344c9cf809f40fd31dba785fe54e8ba5b9a3583789822",
+    "tamano_publicado_MB": 6.25,
+    "fecha_consulta": "2026-12-24",
+    "fecha_descarga": "2026-12-25T03:18:26.317426+00:00",
+    "sha256_local": "2d95861825bb4184404344c9cf809f40fd31dba785fe54e8ba5b9a3583789822",
+    "bytes": 6248291,
+    "names": {
+      "0": "license_plate"
+    },
+    "estado": "EXPERIMENTAL / SOLO DEMO / NO_PROMOVER",
+    "mapping": {
+      "0": "placa"
+    },
+    "arch": [
+      "Conv",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "SPPF",
+      "Upsample",
+      "Concat",
+      "C2f",
+      "Upsample",
+      "Concat",
+      "C2f",
+      "Conv",
+      "Concat",
+      "C2f",
+      "Conv",
+      "Concat",
+      "C2f",
+      "Detect"
+    ],
+    "params": 3011043,
+    "train_size": 640,
+    "ultralytics": "8.4.216",
+    "task": "detect",
+    "torch": "2.14.1+cu126",
+    "fps": 157.12,
+    "vram_mib": 14.0,
+    "fp16": true,
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "fixtures": {
+      "000000000064.jpg": [],
+      "000000000071.jpg": [],
+      "000000000073.jpg": [],
+      "000000000086.jpg": [],
+      "000000000094.jpg": [],
+      "000000000142.jpg": [],
+      "000000000149.jpg": [],
+      "000000000164.jpg": [],
+      "000000000241.jpg": [],
+      "000000000247.jpg": [],
+      "000000000260.jpg": [],
+      "000000000283.jpg": [],
+      "000000000307.jpg": [],
+      "000000000328.jpg": [],
+      "000000000359.jpg": [],
+      "000000000387.jpg": [],
+      "000000000395.jpg": [],
+      "000000000419.jpg": [],
+      "000000000486.jpg": [],
+      "000000000529.jpg": [],
+      "000000000540.jpg": [],
+      "000000000560.jpg": [],
+      "000000000629.jpg": [],
+      "000000000643.jpg": [],
+      "000000000650.jpg": [],
+      "plate.jpg": []
+    },
+    "diagnostico": {
+      "modelo": "placas",
+      "sha256": "2d95861825bb4184404344c9cf809f40fd31dba785fe54e8ba5b9a3583789822",
+      "umbral": 0.65,
+      "dispositivo": "cuda:0",
+      "frames": 7,
+      "etiquetas": 7,
+      "fps": 3.69,
+      "vram_mib": 16.55,
+      "tn": 6,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "arquitectura_inferida": "YOLOv8n compatible por topologia C2f/SPPF/Detect y parametros",
+    "metodo_fps": "bus.jpg 640 CUDA quantize=16, 5 calentamientos y 60 iteraciones",
+    "control_placa": {
+      "umbrales": [
+        0.35,
+        0.65
+      ],
+      "completa": [
+        false,
+        false
+      ],
+      "roi": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "archivo": "armas.pt",
+    "url": "https://huggingface.co/Sai9391/Weapon-detection-yolov8m/resolve/main/model/yolo_v8m_best(65).pt",
+    "licencia": "MIT",
+    "sha256_publicado": "494d5b023a3b8a88b46ed73530959548758361a3e336e1700f5ded949a3b6f36",
+    "tamano_publicado_MB": 49.61,
+    "fecha_consulta": "2026-12-24",
+    "fecha_descarga": "2026-12-25T04:10:00+00:00",
+    "sha256_local": "494d5b023a3b8a88b46ed73530959548758361a3e336e1700f5ded949a3b6f36",
+    "bytes": 52027410,
+    "names": {
+      "0": "gun",
+      "1": "knife"
+    },
+    "estado": "CUARENTENA / NO_PROMOVER",
+    "mapping": {
+      "0": "arma_fuego",
+      "1": "arma_blanca"
+    },
+    "arch": [
+      "Conv",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "Conv",
+      "C2f",
+      "SPPF",
+      "Upsample",
+      "Concat",
+      "C2f",
+      "Upsample",
+      "Concat",
+      "C2f",
+      "Conv",
+      "Concat",
+      "C2f",
+      "Conv",
+      "Concat",
+      "C2f",
+      "Detect"
+    ],
+    "params": 25857478,
+    "train_size": 640,
+    "ultralytics": "8.4.216",
+    "task": "detect",
+    "torch": "2.14.1+cu126",
+    "fps": 138.4,
+    "vram_mib": 14.0,
+    "fp16": true,
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "fixtures": {
+      "000000000064.jpg": [],
+      "000000000071.jpg": [],
+      "000000000073.jpg": [],
+      "000000000086.jpg": [],
+      "000000000094.jpg": [],
+      "000000000142.jpg": [],
+      "000000000149.jpg": [],
+      "000000000164.jpg": [],
+      "000000000241.jpg": [],
+      "000000000247.jpg": [],
+      "000000000260.jpg": [],
+      "000000000283.jpg": [],
+      "000000000307.jpg": [],
+      "000000000328.jpg": [],
+      "000000000359.jpg": [],
+      "000000000387.jpg": [],
+      "000000000395.jpg": [],
+      "000000000419.jpg": [],
+      "000000000486.jpg": [],
+      "000000000529.jpg": [],
+      "000000000540.jpg": [],
+      "000000000560.jpg": [],
+      "000000000629.jpg": [],
+      "000000000643.jpg": [],
+      "000000000650.jpg": [],
+      "plate.jpg": []
+    },
+    "diagnostico": {
+      "estado": "Pendiente de validacion positiva y negativos dificiles"
+    },
+    "arquitectura_inferida": "YOLOv8m compatible por topologia C2f/SPPF/Detect y parametros",
+    "metodo_fps": "bus.jpg 640 CUDA quantize=16, 5 calentamientos y 60 iteraciones"
+  }
+]

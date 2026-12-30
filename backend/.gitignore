@@ -1,0 +1,16 @@
+*.db*
+*.log
+*.pt
+.env*
+__pycache__/
+test-output/
+evidencias/
+videos/*
+!videos/diagnostico/
+videos/diagnostico/*
+!videos/diagnostico/.gitkeep
+registro_alertas.txt
+.venv/
+_legacy_respaldo/
+models/weights/
+!.env.example
