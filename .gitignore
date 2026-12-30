@@ -32,3 +32,4 @@ backend/videos/diagnostico/*
 node_modules/
 .DS_Store
 Thumbs.db
+backend/evidencias/*
